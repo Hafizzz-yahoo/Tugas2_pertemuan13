@@ -8,9 +8,19 @@
         <i class="bi bi-book"></i>
         Daftar Buku
     </h1>
-    <a href="{{ route('buku.create') }}" class="btn btn-primary">
-        <i class="bi bi-plus-circle"></i> Tambah Buku
-    </a>
+    <div>
+        <a href="{{ route('buku.export') }}"
+           class="btn btn-success">
+
+            <i class="bi bi-download"></i>
+            Export CSV
+        </a>
+        <a href="{{ route('buku.create') }}"
+           class="btn btn-primary">
+            <i class="bi bi-plus-circle"></i>
+            Tambah Buku
+        </a>
+    </div>
 </div>
  
 {{-- Statistik Cards --}}
