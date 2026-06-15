@@ -26,4 +26,7 @@ Route::post('/buku/bulk-delete', [BukuController::class, 'bulkDelete'])
 Route::resource('buku', BukuController::class);
 
 // Anggota
-Route::resource('anggota', AnggotaController::class);
+Route::resource('anggota', AnggotaController::class)
+    ->parameters([
+        'anggota' => 'anggota',
+    ]);
