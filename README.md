@@ -64,3 +64,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+##Output Tugas
+<img width="1195" height="573" alt="Cuplikan layar 2026-06-15 115022" src="https://github.com/user-attachments/assets/a2505512-a22b-4214-ba93-4a4089062831" />
+<img width="794" height="240" alt="Cuplikan layar 2026-06-15 145831" src="https://github.com/user-attachments/assets/26eec51d-5a2f-4709-920e-2814fb73c6be" />
