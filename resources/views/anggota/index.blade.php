@@ -8,10 +8,22 @@
         <i class="bi bi-people"></i>
         Daftar Anggota
     </h1>
-    <a href="{{ route('anggota.create') }}" class="btn btn-success">
-        <i class="bi bi-plus-circle"></i> Tambah Anggota
-    </a>
-</div>
+
+    <div class="d-flex gap-2">
+        <a href="{{ route('anggota.export') }}" class="btn btn-success">
+            <i class="bi bi-file-earmark-excel"></i>
+            Export Excel
+        </a>
+
+        <a href="{{ route('anggota.create') }}" class="btn btn-primary">
+            <i class="bi bi-plus-circle"></i>
+            Tambah Anggota
+        </a>
+    </div>
+</div>   
+
+{{-- Statistik --}}
+<div class="row mb-4">
  
 {{-- Statistik --}}
 <div class="row mb-4">

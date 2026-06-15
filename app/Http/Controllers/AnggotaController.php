@@ -6,6 +6,8 @@ use Illuminate\Http\Request;
 use App\Models\Anggota;
 use App\Http\Requests\StoreAnggotaRequest;
 use App\Http\Requests\UpdateAnggotaRequest;
+use App\Exports\AnggotaExport;
+use Maatwebsite\Excel\Facades\Excel;
  
 class AnggotaController extends Controller
 {
@@ -98,6 +100,17 @@ class AnggotaController extends Controller
                             ->withInput()
                             ->with('error', 'Gagal mengupdate anggota: ' . $e->getMessage());
         }
+    }
+
+    /**
+     * Export data anggota ke Excel.
+     */
+    public function export()
+    {
+        return Excel::download(
+            new AnggotaExport,
+            'anggota_' . date('Y-m-d_His') . '.xlsx'
+        );
     }
 
     /**
